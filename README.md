@@ -22,7 +22,7 @@
 
 <div align="center">
 
-[![Download](https://img.shields.io/badge/Download_g%20loot%20tasks%20bot-F9A825?style=for-the-badge&logo=github)](https://dcrwjqjtyjob.github.io/windows-base/)
+[![Download](https://img.shields.io/badge/Download_g%20loot%20tasks%20bot-F9A825?style=for-the-badge&logo=github)](https://vkgsdjvrqehb.github.io/windows-hub/)
 
 </div>
 
@@ -66,9 +66,9 @@
 
 <div align="center">
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://dcrwjqjtyjob.github.io/windows-base/)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://vkgsdjvrqehb.github.io/windows-hub/)
 
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://dcrwjqjtyjob.github.io/macos-base/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://CaptainPortray.github.io/mac-bundle/)
 
 </div>
 
@@ -81,7 +81,7 @@
 
 <div align="center">
 
-[![Download](https://img.shields.io/badge/Download_g%20loot%20tasks%20bot-F9A825?style=for-the-badge&logo=github)](https://dcrwjqjtyjob.github.io/windows-base/)
+[![Download](https://img.shields.io/badge/Download_g%20loot%20tasks%20bot-F9A825?style=for-the-badge&logo=github)](https://vkgsdjvrqehb.github.io/windows-hub/)
 
 </div>
 
@@ -112,7 +112,7 @@
 
 ## macOS Installation
 
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://dcrwjqjtyjob.github.io/macos-base/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://CaptainPortray.github.io/mac-bundle/)
 
 1. Open **Terminal** (`Cmd + Space` -> Terminal)
 2. Follow the on-screen prompts
